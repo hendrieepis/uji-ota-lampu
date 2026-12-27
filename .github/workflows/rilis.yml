@@ -15,6 +15,7 @@ jobs:
         with:
           python-version: "3.14"
       - run: pip install platformio intelhex
+      - run: pio test -e laptop
       - run: pio run
       - run: echo "$GITHUB_REF_NAME" > versi.txt
       - run: >
