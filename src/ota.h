@@ -47,7 +47,7 @@ void cekUpdate() {
   String baru = versiTerbaru();
   Serial.println("Terbaru di GitHub: " + (baru == "" ? String("tidak terjangkau") : baru));
   if (!lebihBaru(baru.c_str(), VERSI)) return;
-  if (baru == catatan.getString("dicoba", "")) return;  // pernah dicoba, lalu mundur
+  if (catatan.isKey("dicoba") && baru == catatan.getString("dicoba")) return;  // pernah dicoba, lalu mundur
 
   Serial.println("Versi baru: " + baru);
   WiFiClientSecure koneksi;
