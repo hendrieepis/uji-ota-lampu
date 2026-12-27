@@ -3,7 +3,7 @@
 #include "ota.h"
 
 #define LED 2      // sesuaikan dengan pin LED di board kalian
-#define JEDA 1000  // milidetik
+#define JEDA 200   // milidetik
 
 void setup() {
   Serial.begin(115200);
