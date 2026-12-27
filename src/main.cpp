@@ -5,8 +5,8 @@
 void setup() {
   Serial.begin(115200);
   Serial.println("Lampu taman " VERSI);
-  Serial.println("Versi sengaja RUSAK");
-  // WiFi.begin();  // memakai Wi-Fi yang tersimpan di alat
+  Serial.println("Versi enam, sudah benar");
+  WiFi.begin();  // memakai Wi-Fi yang tersimpan di alat
   while (WiFi.status() != WL_CONNECTED && millis() < 60000) delay(100);
   sahkanFirmware(WiFi.status() == WL_CONNECTED);
 }
