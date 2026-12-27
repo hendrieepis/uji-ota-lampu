@@ -8,7 +8,7 @@
 void setup() {
   Serial.begin(115200);
   pinMode(LED, OUTPUT);
-  // WiFi.begin();  // sengaja kosong: memakai Wi-Fi yang tersimpan
+  WiFi.begin();  // sengaja kosong: memakai Wi-Fi yang tersimpan
   while (WiFi.status() != WL_CONNECTED && millis() < 60000) delay(100);
   sahkanFirmware(WiFi.status() == WL_CONNECTED);
 }
